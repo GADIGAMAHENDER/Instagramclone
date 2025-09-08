@@ -1,0 +1,25 @@
+{
+  "short_name": "InstaLite",
+  "name": "Instagram Login Clone",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "apple.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "android.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}

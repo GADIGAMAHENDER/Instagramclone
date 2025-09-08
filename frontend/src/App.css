@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+.insta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.insta-login-box {
+  
+  
+  padding: 40px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.insta-logo {
+  font-family: 'Grand Hotel', cursive;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #dbdbdb;
+  background-color: #fafafa;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.insta-login-button {
+  background-color: #8E8EFF;
+  color: white;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.insta-or-divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.insta-or-divider div {
+  flex: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.insta-or-divider span {
+  margin: 0 18px;
+  font-size: 13px;
+  color: #8e8e8e;
+  font-weight: 600;
+}
+
+.insta-facebook-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(209, 92%, 69%);
+  font-weight: 600;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.insta-facebook-login img {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+}
+
+.insta-facebook-login a {
+  text-decoration: none;
+  color: #4cb5f9;
+  display: flex;
+  align-items: center;
+
+}
+
+.insta-forgot {
+  font-size: 14px;
+  color:BLACK;
+  text-decoration: none;
+  margin-top: 12px;
+}
+
+.insta-signup-box {
+  
+  
+  padding: 20px;
+  width: 300px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.insta-signup-link {
+  color: oklab(49.354% 0.04533 -0.27723);
+  font-weight: 600;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+.insta-footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 12px;
+  color: #8e8e8e;
+  max-width: 80%;
+}
+
+.insta-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.insta-footer-links a {
+  color: #8e8e8e;
+  text-decoration: none;
+}
+
+.insta-footer-copy {
+  margin-top: 10px;
+}
+setError{
+  color: red;
+}
